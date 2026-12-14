@@ -7,7 +7,7 @@ rust-version.workspace = true
 
 [dependencies]
 bareline-renderer = { path = "../renderer" }
-unicode-segmentation = "=1.13.3"
+unicode-segmentation = "=1.14.0"
 
 [dev-dependencies]
 bareline-settings = { path = "../settings" }

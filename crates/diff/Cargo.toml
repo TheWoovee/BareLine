@@ -7,6 +7,6 @@ rust-version.workspace = true
 
 [dependencies]
 bareline-document = { path = "../document" }
-unicode-segmentation = "=1.13.3"
+unicode-segmentation = "=1.14.0"
 
 bareline-unicode-fold = { path = "../unicode-fold" }

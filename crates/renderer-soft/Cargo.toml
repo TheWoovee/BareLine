@@ -14,7 +14,7 @@ cosmic-text = { version = "=0.19.0", default-features = false, features = ["std"
 tiny-skia = { version = "=0.11.4", default-features = false, features = ["std", "simd", "png-format"] }
 # Presentation to a winit window. KMS (drawing without a display server) is not needed.
 softbuffer = { version = "=0.4.8", default-features = false, features = ["x11", "x11-dlopen", "wayland", "wayland-dlopen"] }
-unicode-segmentation = "=1.13.3"
+unicode-segmentation = "=1.14.0"
 winit.workspace = true
 
 [dev-dependencies]

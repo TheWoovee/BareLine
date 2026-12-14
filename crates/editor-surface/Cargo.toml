@@ -13,7 +13,7 @@ bareline-renderer = { path = "../renderer" }
 bareline-ui = { path = "../ui" }
 bareline-syntax = { path = "../syntax" }
 bareline-commands = { path = "../commands" }
-unicode-segmentation = "=1.13.3"
+unicode-segmentation = "=1.14.0"
 
 [dev-dependencies]
 bareline-renderer-recording = { path = "../renderer-recording" }

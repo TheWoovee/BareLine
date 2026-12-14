@@ -9,7 +9,7 @@ rust-version.workspace = true
 bareline-commands = { path = "../commands" }
 bareline-ui = { path = "../ui" }
 bareline-renderer = { path = "../renderer" }
-unicode-segmentation = "=1.13.3"
+unicode-segmentation = "=1.14.0"
 bareline-document = { path = "../document" }
 bareline-editor-surface = { path = "../editor-surface" }
 bareline-file-io = { path = "../file-io" }
